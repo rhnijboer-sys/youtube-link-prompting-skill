@@ -29,7 +29,7 @@ More things to try:
 ## Install
 
 ```bash
-git clone https://github.com/rhnijboer-sys/youtube-link-prompting-skill.git
+git clone https://github.com/Sammetjuhhh9409/youtube-link-prompting-skill.git
 mkdir -p ~/.claude/skills
 cp -R youtube-link-prompting-skill/skills/link ~/.claude/skills/link
 ```
@@ -47,7 +47,7 @@ To use it in one project only, copy the folder to `.claude/skills/link` inside t
 
 ## Made by
 
-sammetjuhhh
+[Sammetjuhhh9409](https://github.com/Sammetjuhhh9409)
 
 ## License
 
