@@ -45,6 +45,10 @@ To use it in one project only, copy the folder to `.claude/skills/link` inside t
 - Claude can only look at the images in a video if it has a browser or a video tool. If not, it uses the title, description or transcript and tells you so.
 - Videos are used as inspiration. Nothing is downloaded or copied.
 
+## Made by
+
+sammetjuhhh
+
 ## License
 
 [MIT](LICENSE)
